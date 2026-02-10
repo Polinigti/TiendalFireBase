@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "919167422589",
+    "project_id": "tiendavirtualfire",
+    "storage_bucket": "tiendavirtualfire.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919167422589:android:002237c84bc23a618de114",
+        "android_client_info": {
+          "package_name": "com.polini.tiendavirtual"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJuVnR6wbyVf9w8oFjwW5251wm6EcT1Ks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
